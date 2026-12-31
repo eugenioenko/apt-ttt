@@ -1,24 +1,5 @@
 Package: ttt
 Architecture: amd64
-Version: 1.12.0-1
-Priority: optional
-Section: editors
-Maintainer: Eugene Yakhnenko <eugenioenko@gmail.com>
-Installed-Size: 17992
-Recommends: git, ripgrep
-Filename: pool/main/t/ttt/ttt_1.12.0-1_amd64.deb
-Size: 5923832
-MD5sum: 9bce9a33be6036af740b427830e574c8
-SHA1: 70620a1f3c92f168568c785855b9ccc94984baaf
-SHA256: b3679ce4a2a2fe6af0106b816bda0776b75c1d6fe272b8a9006ff0ee3cf36ba0
-SHA512: 29b1d50064c54534d07c6751e885adc93da13948e0f238a93823f96adfe2bb68a9b15e6a6817a4cff925b37fb143e46f33ac54d18ddd68efdf086e0761dd75fe
-Homepage: https://tttedit.dev
-Description: Terminal text editor
- A terminal text editor with syntax highlighting, Git integration,
- language server support, and Lua plugins.
-
-Package: ttt
-Architecture: amd64
 Version: 1.12.1-1
 Priority: optional
 Section: editors
@@ -88,6 +69,25 @@ MD5sum: ed6ab6fb15eae1c6da90715f51aface7
 SHA1: 83402191db3df37366b1a2259252502cf3c19e32
 SHA256: f97594894786bdb3d2238d1ad8e380962371dba4c83b98ee639ed18f35590cb9
 SHA512: 3fd9a9be230601e31305fd0a28a1587032dae4ed6f3169448ab991aa9c476f836001e9c66891943b332c9a62e7b5e2e576b241949ad0724827cf5e58b006dadd
+Homepage: https://tttedit.dev
+Description: Terminal text editor
+ A terminal text editor with syntax highlighting, Git integration,
+ language server support, and Lua plugins.
+
+Package: ttt
+Architecture: amd64
+Version: 2.1.0-1
+Priority: optional
+Section: editors
+Maintainer: Eugene Yakhnenko <eugenioenko@gmail.com>
+Installed-Size: 21312
+Recommends: git, ripgrep
+Filename: pool/main/t/ttt/ttt_2.1.0-1_amd64.deb
+Size: 6770020
+MD5sum: 21c1622b52e4f3df6579b03471c8999b
+SHA1: 43d537af9d647b8a9241468339a798ed4211e27c
+SHA256: 7edd472fa135ec7accc51a49461163bf16a5efb27672c35920f3c3ca99c1af18
+SHA512: 317c40011aed4557cb9ed61f21f8f1876e70850ac2d377ccf655ca8a842831452cbf7b0c33580139a057115f534a48560f87269e4411c1580db280bc6fb95823
 Homepage: https://tttedit.dev
 Description: Terminal text editor
  A terminal text editor with syntax highlighting, Git integration,

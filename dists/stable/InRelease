@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 00:25:37 +0000
+Date: Thu, 31 Dec 2026 19:56:56 +0000
 Description: ttt Debian and Ubuntu packages
 Label: ttt
 Origin: ttt
 Suite: stable
 MD5Sum:
- 78b97de50db74d6446622152e8fa323c             3613 main/binary-amd64/Packages
- 98574230b5e4c6f9e1fd58f005eddfae             1286 main/binary-amd64/Packages.gz
- b9e89377a228b473d00e403b81e5ca88             3613 main/binary-arm64/Packages
- c7718a1a12f0a0764e819185b675c999             1283 main/binary-arm64/Packages.gz
+ b950e96734dd1eaaef2421627f81749f             3611 main/binary-amd64/Packages
+ 46b4d08eb31a7121d4233142c981cd51             1297 main/binary-amd64/Packages.gz
+ cefdf11c66988d8904231ab7ffcba81f             3611 main/binary-arm64/Packages
+ 56ca28fb9477a1e8cbdd93e453b05808             1296 main/binary-arm64/Packages.gz
 SHA1:
- 22e5cba1bb7cf729dec188a678174936af3ada18             3613 main/binary-amd64/Packages
- cd547319bc12463481c9f4644104492e247cd84e             1286 main/binary-amd64/Packages.gz
- b5a8acdeea3beba6291a8687dcbc6b3b12e93ce5             3613 main/binary-arm64/Packages
- 16fcbaa7f252de343ae591ce7605ceaae82ba322             1283 main/binary-arm64/Packages.gz
+ 4196e7fe0f0f5ecf4b339c0add759c10a477f68b             3611 main/binary-amd64/Packages
+ 2987cca0e26e1357b72bea9f6f8a7b6de859d394             1297 main/binary-amd64/Packages.gz
+ 7b40489fb95eacc75a19943121886754353b2781             3611 main/binary-arm64/Packages
+ 730d0d7739ed8fed321dfa6dbd9dbfcfcfc5053e             1296 main/binary-arm64/Packages.gz
 SHA256:
- 853b3e190d7502866a46182fda150800b19e95f4524c62ec8f296ad3ff3860f6             3613 main/binary-amd64/Packages
- f273877cb8b2d06678aed23c8ac1c3ec9dd8f0bbfc0f769b5a137801018833cc             1286 main/binary-amd64/Packages.gz
- 6d31440c0827289725a17dd35b1fe195afb205db70847fd3c75bb88be2268827             3613 main/binary-arm64/Packages
- a897be13177757f9bf0577b731289031ec6be1ad31e9c4b5912d99cef9e99160             1283 main/binary-arm64/Packages.gz
+ 7a988cf192ae483a6f85164e8e67629ea1127bdf36b3731d47896681a222ff13             3611 main/binary-amd64/Packages
+ 9c4b89b5bda11c12ee48ff40ab5ff39b5e139890db6ce62bf70422e21e8f270c             1297 main/binary-amd64/Packages.gz
+ d4dc7111dc4494d5be20ab74db927acfde665053164f1f07d46eebca6ce02492             3611 main/binary-arm64/Packages
+ c7fc5ec6e5e5d31ccd03486489caf71ba7a0e1f89e68bec77c327ca7bbb00b6b             1296 main/binary-arm64/Packages.gz
 SHA512:
- 54c4199caf2386779cee6567c4bbcaef103bcb45de64038e56204b0fe72eeab8659ab3bfcfc01e520cf7b1b44331f8ccaa8d8e666c55fbd9663474c852843935             3613 main/binary-amd64/Packages
- ce5d8b900f8a50f32759f0949a9f6b92e72115e8389206022a15d8b74d47cc40c55edb191fd847466ac1f0088eb87a625b80b3c747028b61407417d540e0990f             1286 main/binary-amd64/Packages.gz
- 55c8e237766443f0b07bd75c2bb41bdec2fe7ddd5088008daad8d5bc534ac902ac20bb74fe702730dc1ce5001cb0f0e74acb8bfd94c1ffe168bc9183381a7c31             3613 main/binary-arm64/Packages
- b031815331d8edda20a5042ce0cae2915545b564b94f49e63d7985c87ea57f6b2766efd5247fe02d4f8dc324a664e376aa45a19b244ae4990e9755a5724bd098             1283 main/binary-arm64/Packages.gz
+ 6dad633679429f7da81c37ff656a443bd119f7c1d5ebc20b264d6ee14c08d0d00d9729eddde6144790477aaa458d18b404994aab1f41f6b9c19c3cb1a3158aba             3611 main/binary-amd64/Packages
+ c421e56b4620c3645674551ed0237a1c917845ce781af8eb45601728f277fa32c590dea5a3f7d9770aaac4a93b752336a5d6354026179ef9b08490d604b06859             1297 main/binary-amd64/Packages.gz
+ 0746c0310091b97acdc70999fdf71ae38e5983a80306cbba32e0b0f3ec29e20270517160576079a3b5978bb0901fc7aed95e7ae25052c27797f87abf4dc27bb3             3611 main/binary-arm64/Packages
+ b53f37f0abd715a66c5fe25953efa59f999d4c220383c4e26c85cfa156958dcba1fcbaf50fc8dfd8c61ff86271bff8942ab8578d22ea86700e72982703d9f1e3             1296 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRjZswIjMLKM90alPtEWYE6XLgwYQUCaxtDAQAKCRBEWYE6XLgw
-YSavAQD/vdHMafKvUZPPqVJnzZEzATedKVoOfw9hGyJs/QQvbQEAwB9/vDxPLJZl
-X99ZHf3mW970gpw7Ab9ZB9g02Y0QwwI=
-=An5N
+iHUEARYKAB0WIQRjZswIjMLKM90alPtEWYE6XLgwYQUCazaziAAKCRBEWYE6XLgw
+YRdQAP9S8+p00gjXK1f2TwCVzgW2MBuffJRjiHzKvrC6E4Q4EQD5AfKdJx6NkhT5
+myCdyl+qw1TKKHmLpwDEjS2nnWGMcgY=
+=3ZvA
 -----END PGP SIGNATURE-----
