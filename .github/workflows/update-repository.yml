@@ -5,7 +5,7 @@ on:
   repository_dispatch:
     types: [new-release]
   schedule:
-    - cron: '23 * * * *'
+    - cron: '23 6 * * *'
   push:
     branches: [main]
   pull_request:

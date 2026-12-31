@@ -40,11 +40,11 @@ If you previously installed ttt with the shell installer, check `command -v ttt`
 
 ## Releases
 
-[Update APT repository](https://github.com/eugenioenko/apt-ttt/actions/workflows/update-repository.yml) checks the latest stable ttt release hourly, on a `new-release` repository dispatch, and when run manually. Pushes to `main` rebuild and publish; pull requests run checks without signing credentials or publishing. GitHub can delay scheduled runs and disables schedules after 60 days without repository activity; a manual run or dispatch remains available.
+[Update APT repository](https://github.com/eugenioenko/apt-ttt/actions/workflows/update-repository.yml) checks the latest stable ttt release daily, on a `new-release` repository dispatch, and when run manually. Pushes to `main` rebuild and publish; pull requests run checks without signing credentials or publishing. GitHub can delay scheduled runs and disables schedules after 60 days without repository activity; a manual run or dispatch remains available.
 
 The workflow downloads the Linux release binaries and verifies both against upstream `checksums.txt`, packages them with `dpkg-deb`, then generates and signs the APT indexes. The newest five versions per architecture are retained on `gh-pages`. GitHub Pages deploys the repository only after real APT install, editor startup, and removal checks pass on Debian 12/13 and Ubuntu 22.04/24.04/26.04.
 
-No cross-repository token is required for hourly updates. To trigger an immediate update from a ttt release workflow, use a token restricted to this repository with Contents write permission:
+No cross-repository token is required for daily updates. To trigger an immediate update from a ttt release workflow, use a token restricted to this repository with Contents write permission:
 
 ```sh
 gh api --method POST repos/eugenioenko/apt-ttt/dispatches \
